@@ -2,104 +2,363 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sebastián García | Portafolio</title>
-    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
 
-    <!-- Nave -->
-    <header>
-        <div class="container nav-container">
-            <div class="logo">Sebastian<span> Garcia</span></div>
-            <ul class="nav-links">
-                <li><a href="#about">Sobre mí</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#projects">Proyectos</a></li>
-                <li><a href="#skills">Habilidades</a></li>
+    <header class="encabezado">
+        <nav class="contenedor nav-pildora" aria-label="Principal">
+            <a href="index.html" class="logo">Sebastián García</a>
+
+            <ul class="nav-enlaces">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
             </ul>
-            <a href="#contact" class="btn btn-primary">Descarga Mi CV</a>
-        </div>
+
+            <a href="#contacto" class="boton boton-primario">Descargar CV</a>
+        </nav>
     </header>
 
-    <!-- Imagen -->
-    <div class="top-banner">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Night_Longyearbyen.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
-            alt="Paisaje de fondo">
+    <div class="banner-superior">
+        <video autoplay loop muted playsinline>
+            <source src="https://www.pexels.com/download/video/7615671/" type="video/mp4" />
+        </video>
+        <div class="banner-degradado"></div>
     </div>
 
-
-    <!-- Inicio -->
-    <section class="hero">
-        <div class="container hero-container">
-            <div class="hero-text">
+    <section class="inicio">
+        <div class="contenedor inicio-contenedor">
+            <div class="inicio-texto">
+                <p class="inicio-etiqueta">INGENIERO DE SISTEMAS</p>
                 <h1>Hola, soy Sebastián García</h1>
-                <h2>Systems Engineer & Full-Stack Java Developer</h2>
-                <p>Desarrollo de servicios backend robustos, APIs y soluciones web integradas en la nube.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
-                    <a href="#contact" class="btn btn-secondary">Contactar</a>
+                <h2>Ingeniero de Sistemas | Full-Stack Developer | Cloud-Focused Builder</h2>
+                <p class="inicio-descripcion">Desarrollo de servicios backend robustos, APIs y soluciones web integradas en la nube.</p>
+                <div class="inicio-botones">
+                    <a href="#proyectos" class="boton boton-primario">Ver Proyectos</a>
+                    <a href="#contacto" class="boton boton-secundario">Contactar</a>
                 </div>
             </div>
-            <div class="hero-img">
-                <img src="https://via.placeholder.com/280" alt="Foto de Perfil">
+
+            <div class="inicio-foto">
+                <img src="https://media.licdn.com/dms/image/v2/D4E03AQGDI0Wyj2Ei0Q/profile-displayphoto-scale_400_400/B4EaEdEW2GGwAg-/0/1791489046702?e=1798070400&v=beta&t=er-QkF6qEbwBhT7u_E7z3iPCov7UIC5itMPOAsNRlvs"
+                    alt="Sebastián García" />
             </div>
         </div>
     </section>
 
-    <!-- SOBRE MÍ -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">Sobre Mí</h2>
-            <p class="section-subtitle">MI PERFIL PROFESIONAL</p>
-            <div class="card">
-                <p>Estudiante de Ingeniería de Sistemas enfocado en desarrollo Backend con Java (Spring Boot) y bases de
-                    datos relacionales, con certificación AWS Certified Cloud Practitioner.</p>
+    <section id="sobre-mi" class="seccion">
+        <div class="contenedor">
+            <p class="seccion-subtitulo">PERFIL</p>
+            <h2 class="seccion-titulo">Sobre Mí</h2>
+            <div class="panel sobre-mi">
+                <div class="sobre-mi-foto">
+                    <img src="https://avatars.githubusercontent.com/u/249515024?v=4" alt="Sebastián García" />
+                </div>
+
+                <div class="sobre-mi-texto">
+                    <p>
+                        Soy estudiante de Ingeniería de Sistemas y desarrollador enfocado en soluciones de software,
+                        apasionado por la tecnología y el aprendizaje continuo. Actualmente, combino el desarrollo
+                        backend con mi crecimiento en Cloud Computing, fortaleciendo mis conocimientos en arquitectura
+                        en la nube, infraestructura, automatización y mejores prácticas para diseñar sistemas
+                        escalables y confiables.
+                    </p>
+
+                    <p>
+                        A largo plazo, planeo especializarme en Machine Learning e Inteligencia Artificial, combinando
+                        la infraestructura en la nube con soluciones basadas en datos para construir sistemas
+                        inteligentes que resuelvan problemas del mundo real.
+                    </p>
+
+                    <p>
+                        Me motiva asumir nuevos retos, trabajar en equipo y aprender constantemente. Actualmente, estoy
+                        abierto a oportunidades de nivel inicial (entry-level), pasantías o mi primer rol en Desarrollo
+                        Backend, así como a proyectos colaborativos en Cloud Computing, DevOps, Machine Learning e
+                        Inteligencia Artificial.
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- SOBRE MÍ -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">Habilidades</h2>
-            <p class="section-subtitle">MI PERFIL PROFESIONAL</p>
-            <div class="card">
-                <p>...</p>
+    <section id="habilidades" class="seccion">
+        <div class="contenedor">
+            <p class="seccion-subtitulo">STACK TÉCNICO</p>
+            <h2 class="seccion-titulo">Habilidades</h2>
+            <div class="cuadricula cuadricula-3">
+
+                <div class="panel">
+                    <h3>Lenguajes y Backend</h3>
+                    <p>Programación orientada a objetos, lógica de negocio, estructuras de datos y servicios web.</p>
+                    <div class="insignias">
+                        <div class="insignia" data-nombre="Java">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
+                        </div>
+                        <div class="insignia" data-nombre="Python">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
+                        </div>
+                        <div class="insignia" data-nombre="Node.js">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+                        </div>
+                        <div class="insignia" data-nombre="MySQL">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" />
+                        </div>
+                        <div class="insignia" data-nombre="PostgreSQL">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+                        </div>
+                        <div class="insignia" data-nombre="MongoDB">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+                        </div>
+                        <div class="insignia" data-nombre="Spring Boot">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" />
+                        </div>
+                        <div class="insignia" data-nombre="R">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" alt="R" />
+                        </div>
+                        <div class="insignia" data-nombre="Postman">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" />
+                        </div>
+                        <div class="insignia" data-nombre="NumPy">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>Web y Frontend</h3>
+                    <p>Construcción de interfaces limpias, diseño responsivo e interactividad en el navegador.</p>
+                    <div class="insignias">
+                        <div class="insignia" data-nombre="HTML5">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" />
+                        </div>
+                        <div class="insignia" data-nombre="CSS3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" />
+                        </div>
+                        <div class="insignia" data-nombre="JavaScript">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" />
+                        </div>
+                        <div class="insignia" data-nombre="TypeScript">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" />
+                        </div>
+                        <div class="insignia" data-nombre="Bootstrap">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" />
+                        </div>
+                        <div class="insignia" data-nombre="Figma">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>Cloud y Seguridad</h3>
+                    <p>Arquitectura esencial en la nube, fundamentos de redes y defensa de sistemas.</p>
+                    <div class="insignias">
+                        <div class="insignia" data-nombre="AWS">
+                            <i class="fab fa-aws icono-aws"></i>
+                        </div>
+                        <div class="insignia" data-nombre="Git">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" />
+                        </div>
+                        <div class="insignia" data-nombre="GitHub">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" />
+                        </div>
+                        <div class="insignia" data-nombre="Docker">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" />
+                        </div>
+                        <div class="insignia" data-nombre="Terraform">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Terraform" />
+                        </div>
+                        <div class="insignia" data-nombre="Kubernetes">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" />
+                        </div>
+                        <div class="insignia" data-nombre="Bash">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" />
+                        </div>
+                        <div class="insignia" data-nombre="Linux">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" />
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- SERVICIOS -->
-    <section id="services" class="section">
-        <div class="container">
-            <h2 class="section-title">Servicios</h2>
-            <p class="section-subtitle">¿QUÉ PUEDO HACER?</p>
-            <div class="grid grid-3">
-                <div class="card">
+    <section class="certificaciones" id="certificaciones">
+        <div class="certificaciones-encabezado">
+            <h2 class="seccion-titulo">Certificaciones</h2>
+        </div>
+
+        <div class="certificaciones-cuadricula">
+            <article class="cert-tarjeta">
+                <div class="cert-imagen-caja">
+                    <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
+                        alt="Certificado AWS Certified Cloud Practitioner" class="cert-imagen" />
+                </div>
+
+                <div class="cert-superior">
+                    <div class="cert-icono" aria-hidden="true">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <span class="cert-fecha">2026</span>
+                </div>
+
+                <h3 class="cert-titulo">AWS Certified Cloud Practitioner</h3>
+                <p class="cert-emisor">Amazon Web Services (AWS)</p>
+
+                <a href="https://www.credly.com/badges/e467e280-c5b9-4e1e-bac5-ee45d20f2dbf/linked_in?t=tgwvk4"
+                    target="_blank" rel="noopener noreferrer" class="cert-enlace">
+                    Ver credencial <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </article>
+
+            <article class="cert-tarjeta">
+                <div class="cert-imagen-caja">
+                    <img src="https://assets.community.aws/a/2wYEJRe62DSNg8QS4P84Ti8d7uI/aws-.webp?imgSize=341x341"
+                        alt="Certificado AWS Certified AI Practitioner" class="cert-imagen" />
+                </div>
+
+                <div class="cert-superior">
+                    <div class="cert-icono" aria-hidden="true">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <span class="cert-fecha">2026</span>
+                </div>
+
+                <h3 class="cert-titulo">AWS Certified AI Practitioner</h3>
+                <p class="cert-emisor">Amazon Web Services (AWS)</p>
+
+                <!-- Pendiente: pegar aquí el enlace de la credencial -->
+                <a href="#" target="_blank" rel="noopener noreferrer" class="cert-enlace">
+                    Ver credencial <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <section id="servicios" class="seccion">
+        <div class="contenedor">
+            <p class="seccion-subtitulo">CAPACIDADES</p>
+            <h2 class="seccion-titulo">Servicios</h2>
+            <div class="cuadricula cuadricula-3">
+                <div class="panel">
                     <h3>Backend Development</h3>
-                    <p>APIs RESTful con Java, Spring Boot y manejo de bases de datos SQL.</p>
+                    <p>Desarrollo de lógica de negocio, estructuración de datos y servicios web organizados en Java.
+                        Busco construir código limpio, mantenible y bien fundamentado.</p>
                 </div>
-                <div class="card">
+                <div class="panel">
                     <h3>Cloud Essentials</h3>
-                    <p>Fundamentos y despliegue de arquitectura en AWS.</p>
+                    <p>Comprensión y aplicación de arquitectura en la nube, buenas prácticas de seguridad, entornos
+                        Linux/contenedores e infraestructura escalable sobre AWS, apoyando despliegues
+                        confiables y automatizados.</p>
                 </div>
-                <div class="card">
+                <div class="panel">
                     <h3>Full-Stack Web</h3>
-                    <p>Integración de interfaces web dinámicas con lógica backend.</p>
+                    <p>Creación de sitios y aplicaciones web responsivas que conectan interfaces claras en el navegador
+                        con la lógica y los datos del sistema. Ideal para dar vida a productos web completos.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- PROYECTOS -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Proyectos</h2>
-            <p class="section-subtitle">TRABAJOS DESTACADOS</p>
-            <div class="grid grid-2">
-                <div class="card">
-                    <h3>Plataforma Agencia de Viajes</h3>
-                    <p>Sistema web con módulo de reservas y panel de control.</p>
+    <section id="proyectos" class="seccion">
+        <div class="contenedor">
+            <p class="seccion-subtitulo">TRABAJOS</p>
+            <h2 class="seccion-titulo">Proyectos</h2>
+            <div class="cuadricula cuadricula-2">
+                <div class="panel">
+                    <h3>Pasión Viajera — Agencia de Viajes</h3>
+                    <p>Sitio web de agencia de viajes con catálogo de destinos, sección institucional y flujo
+                        interactivo.</p>
+                    <div class="etiquetas">
+                        <span class="etiqueta">HTML</span>
+                        <span class="etiqueta">CSS</span>
+                        <span class="etiqueta">Bootstrap</span>
+                        <span class="etiqueta">JavaScript</span>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h3>Sistemas y Prácticas en Java</h3>
+                    <p>Ejercicios y módulos aplicando encapsulamiento, herencia, polimorfismo, arreglos y manejo de
+                        datos.</p>
+                    <div class="etiquetas">
+                        <span class="etiqueta">Java</span>
+                        <span class="etiqueta">POO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+        <div class="contenedor">
+            <p class="seccion-subtitulo">CANAL DIRECTO</p>
+            <h2 class="seccion-titulo">Contáctame</h2>
+
+            <p class="contacto-descripcion">
+                ¿Tienes una oportunidad laboral, un proyecto tecnológico
+                o simplemente quieres conectar? Estoy abierto a conversar.
+            </p>
+
+            <div class="contacto-enlaces">
+                <a href="https://www.linkedin.com/in/juansebastiangg/" target="_blank" rel="noopener noreferrer"
+                    class="contacto-item">
+                    <span class="contacto-icono"><i class="fab fa-linkedin"></i></span>
+                    <span class="contacto-texto">
+                        <strong>LinkedIn</strong>
+                        <small>Sebastian Garcia</small>
+                    </span>
+                </a>
+
+                <a href="mailto:sebastiang.swo@gmail.com" class="contacto-item">
+                    <span class="contacto-icono"><i class="fas fa-envelope"></i></span>
+                    <span class="contacto-texto">
+                        <strong>Email</strong>
+                        <small>sebastiang.swo@gmail.com</small>
+                    </span>
+                </a>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Bogota,+Colombia" target="_blank"
+                    rel="noopener noreferrer" class="contacto-item">
+                    <span class="contacto-icono"><i class="fas fa-location-dot"></i></span>
+                    <span class="contacto-texto">
+                        <strong>Ubicación</strong>
+                        <small>Bogotá, Colombia</small>
+                    </span>
+                </a>
+
+                <a href="https://github.com/SebastianGarcia333" target="_blank" rel="noopener noreferrer"
+                    class="contacto-item">
+                    <span class="contacto-icono"><i class="fab fa-github"></i></span>
+                    <span class="contacto-texto">
+                        <strong>GitHub</strong>
+                        <small>SebastianGarcia333</small>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pie-pagina">
+        <div class="contenedor pie-fila">
+            <span>Sebastián García</span>
+            <span>Ingeniería de Sistemas</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
