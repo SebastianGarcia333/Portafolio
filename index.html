@@ -29,7 +29,10 @@
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
 
-            <a href="Plus/CV.pdf" class="boton boton-primario">Descargar CV</a>
+            <a href="Plus/CV_Juan Sebastian Garcia.pdf" target="_blank" rel="noopener noreferrer"
+                onclick="descargarCV()" class="boton boton-primario">
+                Descargar CV
+            </a>
         </nav>
     </header>
 
@@ -59,8 +62,7 @@
             </div>
 
             <div class="inicio-foto">
-                <img src="Plus/me.png"
-                    alt="Sebastián García" />
+                <img src="Plus/me.png" alt="Sebastián García" />
             </div>
         </div>
     </section>
@@ -387,6 +389,17 @@
             <span>Ingeniería de Sistemas</span>
         </div>
     </footer>
+
+    <script>
+        function descargarCV() {
+            const enlace = document.createElement('a');
+            enlace.href = 'Plus/CV_Juan Sebastian Garcia.pdf';
+            enlace.download = 'CV_Juan Sebastian Garcia.pdf';
+            document.body.appendChild(enlace);
+            enlace.click();
+            document.body.removeChild(enlace);
+        }
+    </script>
 
 </body>
 
