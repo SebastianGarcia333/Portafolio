@@ -22,17 +22,23 @@
             <a href="index.html" class="logo">Sebastian Garcia</a>
 
             <ul class="nav-enlaces">
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#sobre-mi" data-i18n="nav_sobre_mi">Sobre mí</a></li>
+                <li><a href="#habilidades" data-i18n="nav_habilidades">Habilidades</a></li>
+                <li><a href="#servicios" data-i18n="nav_servicios">Servicios</a></li>
+                <li><a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a></li>
+                <li><a href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
             </ul>
 
-            <a href="Plus/CV_Juan Sebastian Garcia.pdf" target="_blank" rel="noopener noreferrer"
-                onclick="descargarCV()" class="boton boton-primario">
-                Descargar CV
-            </a>
+            <div class="nav-acciones">
+                <button type="button" id="btnIdioma" class="boton-idioma" aria-label="Cambiar idioma a inglés">
+                    EN
+                </button>
+
+                <a href="Plus/CV_Juan Sebastian Garcia.pdf" target="_blank" rel="noopener noreferrer"
+                    id="btnDescargarCV" class="boton boton-primario" data-i18n="btn_cv">
+                    Descargar CV
+                </a>
+            </div>
         </nav>
     </header>
 
@@ -46,14 +52,14 @@
     <section class="inicio">
         <div class="contenedor inicio-contenedor">
             <div class="inicio-texto">
-                <p class="inicio-etiqueta">INGENIERO DE SISTEMAS</p>
-                <h1>Hola, soy Sebastián García</h1>
-                <h2>Ingeniero de Sistemas | Full-Stack Developer | Cloud-Focused Builder</h2>
-                <p class="inicio-descripcion">Desarrollo arquitectura backend, frontend y soluciones en la nube pensadas
+                <p class="inicio-etiqueta" data-i18n="hero_etiqueta">INGENIERO DE SISTEMAS</p>
+                <h1 data-i18n="hero_titulo">Hola, soy Sebastián García</h1>
+                <h2 data-i18n="hero_subtitulo">Ingeniero de Sistemas | Full-Stack Developer | Cloud-Focused Builder</h2>
+                <p class="inicio-descripcion" data-i18n="hero_desc">Desarrollo arquitectura backend, frontend y soluciones en la nube pensadas
                     para crecer sin fricción, combinando buenas prácticas de ingeniería, automatización y bases sólidas
                     para sistemas impulsados por datos</p>
                 <div class="inicio-botones">
-                    <a href="#proyectos" class="boton boton-primario">Ver Proyectos</a>
+                    <a href="#proyectos" class="boton boton-primario" data-i18n="btn_proyectos">Ver Proyectos</a>
                     <a href="https://www.linkedin.com/in/juansebastiangg/" target="_blank" rel="noopener noreferrer"
                         class="boton boton-secundario">
                         <i class="fab fa-linkedin" style="margin-right: 7px;"></i>LinkedIn
@@ -69,15 +75,15 @@
 
     <section id="sobre-mi" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo">PERFIL</p>
-            <h2 class="seccion-titulo">Sobre Mí</h2>
+            <p class="seccion-subtitulo" data-i18n="sec_sobre_sub">PERFIL</p>
+            <h2 class="seccion-titulo" data-i18n="sec_sobre_tit">Sobre Mí</h2>
             <div class="panel sobre-mi">
                 <div class="sobre-mi-foto">
                     <img src="Plus/meaws.jpg" alt="Sebastián García" />
                 </div>
 
                 <div class="sobre-mi-texto">
-                    <p>
+                    <p data-i18n="sobre_p1">
                         Soy estudiante de Ingeniería de Sistemas y desarrollador enfocado en soluciones de software,
                         apasionado por la tecnología y el aprendizaje continuo. Actualmente, combino el desarrollo
                         backend con mi crecimiento en Cloud Computing, fortaleciendo mis conocimientos en arquitectura
@@ -85,13 +91,13 @@
                         escalables y confiables.
                     </p>
 
-                    <p>
+                    <p data-i18n="sobre_p2">
                         A largo plazo, planeo especializarme en Machine Learning e Inteligencia Artificial, combinando
                         la infraestructura en la nube con soluciones basadas en datos para construir sistemas
                         inteligentes que resuelvan problemas del mundo real.
                     </p>
 
-                    <p>
+                    <p data-i18n="sobre_p3">
                         Me motiva asumir nuevos retos, trabajar en equipo y aprender constantemente. Actualmente, estoy
                         abierto a oportunidades de nivel inicial (entry-level), pasantías o mi primer rol en Desarrollo
                         Backend, así como a proyectos colaborativos en Cloud Computing, DevOps, Machine Learning e
@@ -104,13 +110,13 @@
 
     <section id="habilidades" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo">STACK TÉCNICO</p>
-            <h2 class="seccion-titulo">Habilidades</h2>
+            <p class="seccion-subtitulo" data-i18n="sec_hab_sub">STACK TÉCNICO</p>
+            <h2 class="seccion-titulo" data-i18n="sec_hab_tit">Habilidades</h2>
             <div class="cuadricula cuadricula-3">
 
                 <div class="panel">
-                    <h3>Lenguajes y Backend</h3>
-                    <p>Programación orientada a objetos, lógica de negocio, estructuras de datos y servicios web.</p>
+                    <h3 data-i18n="hab_back_tit">Lenguajes y Backend</h3>
+                    <p data-i18n="hab_back_desc">Programación orientada a objetos, lógica de negocio, estructuras de datos y servicios web.</p>
                     <div class="insignias">
                         <div class="insignia" data-nombre="Java">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
@@ -156,8 +162,8 @@
                 </div>
 
                 <div class="panel">
-                    <h3>Web y Frontend</h3>
-                    <p>Construcción de interfaces limpias, diseño responsivo e interactividad en el navegador.</p>
+                    <h3 data-i18n="hab_front_tit">Web y Frontend</h3>
+                    <p data-i18n="hab_front_desc">Construcción de interfaces limpias, diseño responsivo e interactividad en el navegador.</p>
                     <div class="insignias">
                         <div class="insignia" data-nombre="HTML5">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
@@ -187,8 +193,8 @@
                 </div>
 
                 <div class="panel">
-                    <h3>Cloud y Seguridad</h3>
-                    <p>Arquitectura esencial en la nube, fundamentos de redes y defensa de sistemas.</p>
+                    <h3 data-i18n="hab_cloud_tit">Cloud y Seguridad</h3>
+                    <p data-i18n="hab_cloud_desc">Arquitectura esencial en la nube, fundamentos de redes y defensa de sistemas.</p>
                     <div class="insignias">
                         <div class="insignia" data-nombre="AWS">
                             <i class="fab fa-aws icono-aws"></i>
@@ -230,7 +236,7 @@
 
     <section class="certificaciones" id="certificaciones">
         <div class="certificaciones-encabezado">
-            <h2 class="seccion-titulo">Certificaciones</h2>
+            <h2 class="seccion-titulo" data-i18n="sec_cert_tit">Certificaciones</h2>
         </div>
 
         <div class="certificaciones-cuadricula">
@@ -252,7 +258,7 @@
 
                 <a href="https://www.credly.com/badges/e467e280-c5b9-4e1e-bac5-ee45d20f2dbf/linked_in?t=tgwvk4"
                     target="_blank" rel="noopener noreferrer" class="cert-enlace">
-                    Ver credencial <i class="fas fa-arrow-up-right-from-square"></i>
+                    <span data-i18n="cert_ver">Ver credencial</span> <i class="fas fa-arrow-up-right-from-square"></i>
                 </a>
             </article>
 
@@ -274,7 +280,7 @@
 
                 <!-- Pendiente: pegar aquí el enlace de la credencial -->
                 <a href="#" target="_blank" rel="noopener noreferrer" class="cert-enlace">
-                    Ver credencial <i class="fas fa-arrow-up-right-from-square"></i>
+                    <span data-i18n="cert_ver">Ver credencial</span> <i class="fas fa-arrow-up-right-from-square"></i>
                 </a>
             </article>
         </div>
@@ -282,23 +288,23 @@
 
     <section id="servicios" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo">CAPACIDADES</p>
-            <h2 class="seccion-titulo">Servicios</h2>
+            <p class="seccion-subtitulo" data-i18n="sec_serv_sub">CAPACIDADES</p>
+            <h2 class="seccion-titulo" data-i18n="sec_serv_tit">Servicios</h2>
             <div class="cuadricula cuadricula-3">
                 <div class="panel">
-                    <h3>Backend Development</h3>
-                    <p>Desarrollo de lógica de negocio, estructuración de datos y servicios web organizados en Java.
+                    <h3 data-i18n="serv1_tit">Backend Development</h3>
+                    <p data-i18n="serv1_desc">Desarrollo de lógica de negocio, estructuración de datos y servicios web organizados en Java.
                         Busco construir código limpio, mantenible y bien fundamentado.</p>
                 </div>
                 <div class="panel">
-                    <h3>Cloud Essentials</h3>
-                    <p>Comprensión y aplicación de arquitectura en la nube, buenas prácticas de seguridad, entornos
+                    <h3 data-i18n="serv2_tit">Cloud Essentials</h3>
+                    <p data-i18n="serv2_desc">Comprensión y aplicación de arquitectura en la nube, buenas prácticas de seguridad, entornos
                         Linux/contenedores e infraestructura escalable sobre AWS, apoyando despliegues
                         confiables y automatizados.</p>
                 </div>
                 <div class="panel">
-                    <h3>Full-Stack Web</h3>
-                    <p>Creación de sitios y aplicaciones web responsivas que conectan interfaces claras en el navegador
+                    <h3 data-i18n="serv3_tit">Full-Stack Web</h3>
+                    <p data-i18n="serv3_desc">Creación de sitios y aplicaciones web responsivas que conectan interfaces claras en el navegador
                         con la lógica y los datos del sistema. Ideal para dar vida a productos web completos.</p>
                 </div>
             </div>
@@ -307,12 +313,12 @@
 
     <section id="proyectos" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo">TRABAJOS</p>
-            <h2 class="seccion-titulo">Proyectos</h2>
+            <p class="seccion-subtitulo" data-i18n="sec_proy_sub">TRABAJOS</p>
+            <h2 class="seccion-titulo" data-i18n="sec_proy_tit">Proyectos</h2>
             <div class="cuadricula cuadricula-2">
                 <div class="panel">
-                    <h3>Pasión Viajera — Agencia de Viajes</h3>
-                    <p>Sitio web de agencia de viajes con catálogo de destinos, sección institucional y flujo
+                    <h3 data-i18n="proy1_tit">Pasión Viajera — Agencia de Viajes</h3>
+                    <p data-i18n="proy1_desc">Sitio web de agencia de viajes con catálogo de destinos, sección institucional y flujo
                         interactivo.</p>
                     <div class="etiquetas">
                         <span class="etiqueta">HTML</span>
@@ -322,8 +328,8 @@
                     </div>
                 </div>
                 <div class="panel">
-                    <h3>Sistemas y Prácticas en Java</h3>
-                    <p>Ejercicios y módulos aplicando encapsulamiento, herencia, polimorfismo, arreglos y manejo de
+                    <h3 data-i18n="proy2_tit">Sistemas y Prácticas en Java</h3>
+                    <p data-i18n="proy2_desc">Ejercicios y módulos aplicando encapsulamiento, herencia, polimorfismo, arreglos y manejo de
                         datos.</p>
                     <div class="etiquetas">
                         <span class="etiqueta">Java</span>
@@ -336,10 +342,10 @@
 
     <section id="contacto" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo">CANAL DIRECTO</p>
-            <h2 class="seccion-titulo">Contáctame</h2>
+            <p class="seccion-subtitulo" data-i18n="sec_cont_sub">CANAL DIRECTO</p>
+            <h2 class="seccion-titulo" data-i18n="sec_cont_tit">Contáctame</h2>
 
-            <p class="contacto-descripcion">
+            <p class="contacto-descripcion" data-i18n="cont_desc">
                 ¿Tienes una oportunidad laboral, un proyecto tecnológico
                 o simplemente quieres conectar? Estoy abierto a conversar.
             </p>
@@ -357,7 +363,7 @@
                 <a href="mailto:sebastiang.swo@gmail.com" class="contacto-item">
                     <span class="contacto-icono"><i class="fas fa-envelope"></i></span>
                     <span class="contacto-texto">
-                        <strong>Email</strong>
+                        <strong data-i18n="cont_email">Email</strong>
                         <small>sebastiang.swo@gmail.com</small>
                     </span>
                 </a>
@@ -366,8 +372,8 @@
                     rel="noopener noreferrer" class="contacto-item">
                     <span class="contacto-icono"><i class="fas fa-location-dot"></i></span>
                     <span class="contacto-texto">
-                        <strong>Ubicación</strong>
-                        <small>Bogotá, Colombia</small>
+                        <strong data-i18n="cont_ubicacion">Ubicación</strong>
+                        <small data-i18n="cont_ciudad">Bogotá, Colombia</small>
                     </span>
                 </a>
 
@@ -386,20 +392,11 @@
     <footer class="pie-pagina">
         <div class="contenedor pie-fila">
             <span>Sebastián García</span>
-            <span>Ingeniería de Sistemas</span>
+            <span data-i18n="pie_carrera">Ingeniería de Sistemas</span>
         </div>
     </footer>
 
-    <script>
-        function descargarCV() {
-            const enlace = document.createElement('a');
-            enlace.href = 'Plus/CV_Juan Sebastian Garcia.pdf';
-            enlace.download = 'CV_Juan Sebastian Garcia.pdf';
-            document.body.appendChild(enlace);
-            enlace.click();
-            document.body.removeChild(enlace);
-        }
-    </script>
+    <script src="motor.js"></script>
 
 </body>
 
