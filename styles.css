@@ -717,14 +717,17 @@ video {
 }
 
 .certificaciones-cuadricula {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
 }
 
 .cert-tarjeta {
     display: flex;
     flex-direction: column;
+    flex: 1 1 310px;
+    max-width: 342px;
     padding: 24px;
     cursor: default;
 }
