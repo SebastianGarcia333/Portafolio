@@ -104,14 +104,13 @@ video {
     min-height: 64px;
     padding: 7px 15px 7px 22px;
     border-radius: 999px;
-    background: rgba(7, 9, 14, 0.82);
+    background: rgba(7, 9, 14, 0.42);
     border: 1px solid rgba(212, 160, 23, 0.24);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(24px) saturate(135%);
+    -webkit-backdrop-filter: blur(24px) saturate(135%);
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
     transition: border-color var(--transicion);
 }
-
 .nav-pildora:hover {
     border-color: rgba(245, 215, 110, 0.45);
 }
@@ -187,29 +186,83 @@ video {
 }
 
 .boton-primario {
-    color: #171006;
-    background: linear-gradient(
-        115deg,
-        #A8750A 0%,
-        #D4A017 20%,
-        #FFF1A8 43%,
-        #F5D76E 55%,
-        #C18A0B 78%,
-        #F5D76E 100%
-    );
-    border: 1px solid #F5D76E;
+    position: relative;
+    overflow: hidden;
+    color: #140D03;
+    text-shadow: 0 1px 0 rgba(255, 244, 184, 0.45);
+    background:
+        radial-gradient(ellipse at 25% 15%, rgba(255, 250, 210, 0.55) 0%, transparent 50%),
+        linear-gradient(
+            120deg,
+            #6E4504 0%,
+            #B8820E 18%,
+            #F5D25B 36%,
+            #FFF6BE 48%,
+            #C99212 64%,
+            #8A5806 84%,
+            #DFAA1E 100%
+        );
+    border: 1px solid #F7DA77;
     box-shadow:
-        0 4px 16px rgba(212, 160, 23, 0.20),
-        inset 0 1px 1px rgba(255, 255, 255, 0.55);
+        0 6px 20px rgba(212, 160, 23, 0.24),
+        0 2px 6px rgba(0, 0, 0, 0.55),
+        inset 0 1px 1px rgba(255, 255, 255, 0.75),
+        inset 0 -2px 5px rgba(92, 56, 3, 0.55);
+    transition:
+        transform var(--transicion),
+        box-shadow var(--transicion),
+        filter var(--transicion),
+        border-color var(--transicion);
+}
+
+/* Reflejo metálico que desliza con elegancia */
+.boton-primario::after {
+    content: "";
+    position: absolute;
+    top: -40%;
+    left: -75%;
+    width: 45%;
+    height: 180%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 252, 224, 0.15),
+        rgba(255, 253, 232, 0.72),
+        rgba(255, 252, 224, 0.15),
+        transparent
+    );
+    transform: rotate(22deg);
+    animation: brilloOro 10s ease-in-out infinite;
+    pointer-events: none;
 }
 
 .boton-primario:hover {
-    filter: brightness(1.12);
+    filter: brightness(1.08) contrast(1.05);
+    border-color: #FFF2A6;
     box-shadow:
-        0 7px 25px rgba(212, 160, 23, 0.32),
-        inset 0 1px 1px rgba(255, 255, 255, 0.65);
+        0 8px 28px rgba(245, 215, 110, 0.38),
+        0 4px 12px rgba(0, 0, 0, 0.65),
+        inset 0 1px 1px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 6px rgba(92, 56, 3, 0.6);
 }
 
+@keyframes brilloOro {
+    0% {
+        left: -75%;
+        opacity: 0;
+    }
+    5% {
+        opacity: 1;
+    }
+    20% {
+        left: 135%;
+        opacity: 1;
+    }
+    21%, 100% {
+        left: 135%;
+        opacity: 0;
+    }
+}
 .boton-secundario {
     color: var(--oro-resalte);
     background: rgba(17, 21, 30, 0.75);
