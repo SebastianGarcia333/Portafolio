@@ -1,4 +1,4 @@
-/* Variables */
+/* Variables de color y efectos */
 
 :root {
     --fondo: #07090E;
@@ -10,6 +10,7 @@
     --oro-resalte: #FFF1A8;
     --oro-profundo: #986509;
 
+    /* Degradado que imita metal dorado, usado en los bordes de las fotos */
     --oro-metalico: linear-gradient(
         115deg,
         #986509 0%,
@@ -34,7 +35,7 @@
 }
 
 
-/* Base */
+/* Estilos base */
 
 *,
 *::before,
@@ -46,6 +47,7 @@
 
 html {
     scroll-behavior: smooth;
+    /* Evita que el encabezado fijo tape el título al navegar por los enlaces */
     scroll-padding-top: 100px;
 }
 
@@ -111,6 +113,7 @@ video {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
     transition: border-color var(--transicion);
 }
+
 .nav-pildora:hover {
     border-color: rgba(245, 215, 110, 0.45);
 }
@@ -127,15 +130,17 @@ video {
     white-space: nowrap;
 }
 
+/* Cohete dorado antes del nombre, el mismo SVG del favicon */
 .logo::before {
     content: "";
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--oro-metalico);
-    box-shadow:
-        0 0 7px rgba(245, 215, 110, 0.5),
-        0 0 15px rgba(212, 160, 23, 0.2);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='35%25' r='65%25'%3E%3Cstop offset='0%25' stop-color='%23FFF1A8'/%3E%3Cstop offset='55%25' stop-color='%23F5D76E'/%3E%3Cstop offset='100%25' stop-color='%23B8820E'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' stroke='%236E4504' stroke-width='0.8' stroke-linejoin='round' d='M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2zM9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: drop-shadow(0 0 6px rgba(245, 215, 110, 0.35));
 }
 
 .nav-enlaces {
@@ -220,6 +225,10 @@ video {
     transform: translateY(-2px);
 }
 
+.boton i {
+    margin-right: 7px;
+}
+
 .boton-primario {
     position: relative;
     overflow: hidden;
@@ -243,14 +252,9 @@ video {
         0 2px 6px rgba(0, 0, 0, 0.55),
         inset 0 1px 1px rgba(255, 255, 255, 0.75),
         inset 0 -2px 5px rgba(92, 56, 3, 0.55);
-    transition:
-        transform var(--transicion),
-        box-shadow var(--transicion),
-        filter var(--transicion),
-        border-color var(--transicion);
 }
 
-/* Reflejo metálico que desliza con elegancia */
+/* Reflejo que cruza el botón cada cierto tiempo */
 .boton-primario::after {
     content: "";
     position: absolute;
@@ -267,7 +271,7 @@ video {
         transparent
     );
     transform: rotate(22deg);
-    animation: brilloOro 10s ease-in-out infinite;
+    animation: brillo-oro 10s ease-in-out infinite;
     pointer-events: none;
 }
 
@@ -281,7 +285,8 @@ video {
         inset 0 -2px 6px rgba(92, 56, 3, 0.6);
 }
 
-@keyframes brilloOro {
+/* El reflejo cruza en el primer 20% del ciclo y el resto del tiempo queda oculto */
+@keyframes brillo-oro {
     0% {
         left: -75%;
         opacity: 0;
@@ -298,6 +303,7 @@ video {
         opacity: 0;
     }
 }
+
 .boton-secundario {
     color: var(--oro-resalte);
     background: rgba(17, 21, 30, 0.75);
@@ -311,8 +317,9 @@ video {
 }
 
 
-/* Banner */
+/* Banner con video */
 
+/* El margen negativo sube el banner por detrás del encabezado */
 .banner-superior {
     position: relative;
     width: 100%;
@@ -331,6 +338,7 @@ video {
     filter: brightness(0.69) contrast(1.08) saturate(0.85);
 }
 
+/* Oscurece el video y lo funde con el fondo de la página */
 .banner-degradado {
     position: absolute;
     inset: 0;
@@ -352,6 +360,7 @@ video {
 
 /* Inicio */
 
+/* El margen negativo coloca el texto encima del banner */
 .inicio {
     position: relative;
     z-index: 2;
@@ -373,7 +382,6 @@ video {
 
 .inicio-etiqueta {
     display: inline-block;
-    max-width: 570px;
     font-family: 'Chakra Petch', sans-serif;
     font-size: 1.08rem;
     font-weight: 700;
@@ -417,6 +425,7 @@ video {
     flex-shrink: 0;
 }
 
+/* Borde dorado: el fondo se pinta dos veces, uno en el interior y el degradado en el borde */
 .inicio-foto img {
     display: block;
     width: 250px;
@@ -470,21 +479,15 @@ video {
 }
 
 
-/* Cuadrículas y paneles */
+/* Cuadrícula y paneles */
 
 .cuadricula {
     display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
 }
 
-.cuadricula-2 {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-}
-
-.cuadricula-3 {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
-}
-
+/* Base compartida por los paneles y las tarjetas de certificación */
 .panel,
 .cert-tarjeta {
     position: relative;
@@ -504,7 +507,7 @@ video {
     padding: 25px;
 }
 
-/* Línea dorada superior */
+/* Línea dorada en el borde superior que se alarga al pasar el mouse */
 .panel::before,
 .cert-tarjeta::before {
     content: "";
@@ -563,9 +566,10 @@ video {
     border-radius: 5px;
     background: rgba(212, 160, 23, 0.07);
     border: 1px solid rgba(212, 160, 23, 0.20);
-    color: var(--oro-resalte);
+    color: var(--texto-suave);
     font-size: 0.87rem;
     font-weight: 600;
+    line-height: 1.75;
     transition:
         background var(--transicion),
         border-color var(--transicion),
@@ -617,6 +621,139 @@ video {
 }
 
 
+/* Educación */
+
+/* Esta sección lleva menos espacio vertical que las demás */
+.seccion.seccion-educacion {
+    padding-top: 38px;
+    padding-bottom: 55px;
+}
+
+.educacion-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.edu-tarjeta {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    padding: 15px 20px;
+    background: var(--fondo-panel);
+    border: 1px solid var(--borde-sutil);
+    border-radius: 12px;
+    box-shadow: var(--sombra-tarjeta);
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.edu-tarjeta::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 36px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--oro-profundo), var(--oro-resalte), var(--oro));
+    opacity: 0.8;
+    transition: width 0.3s ease;
+}
+
+.edu-tarjeta:hover {
+    transform: translateY(-2px);
+    background: var(--fondo-panel-hover);
+    border-color: rgba(212, 160, 23, 0.38);
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.32),
+        0 0 14px rgba(212, 160, 23, 0.06);
+}
+
+.edu-tarjeta:hover::before {
+    width: 65px;
+}
+
+.edu-logo-caja {
+    flex-shrink: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 11px;
+    background: rgba(10, 13, 21, 0.95);
+    border: 1px solid rgba(212, 160, 23, 0.24);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color var(--transicion);
+}
+
+.edu-tarjeta:hover .edu-logo-caja {
+    border-color: var(--oro-brillante);
+}
+
+.edu-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.edu-contenido {
+    flex: 1;
+    min-width: 0;
+}
+
+.edu-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.edu-titulo {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--blanco);
+    line-height: 1.25;
+}
+
+.edu-institucion {
+    color: var(--oro-brillante);
+    font-weight: 700;
+    font-size: 0.92rem;
+    line-height: 1.3;
+}
+
+.edu-estado {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--oro-resalte);
+    background: rgba(212, 160, 23, 0.11);
+    border: 1px solid rgba(212, 160, 23, 0.28);
+    white-space: nowrap;
+}
+
+.edu-descripcion {
+    color: var(--texto-suave);
+    font-size: 0.93rem;
+    line-height: 1.5;
+}
+
+
 /* Insignias de habilidades */
 
 .insignias {
@@ -652,7 +789,7 @@ video {
     filter: brightness(1.15);
 }
 
-/* Tooltip con el nombre */
+/* Globo con el nombre de la tecnología, toma el texto del atributo data-nombre */
 .insignia::after {
     content: attr(data-nombre);
     display: none;
@@ -686,7 +823,7 @@ video {
     display: block;
 }
 
-/* Iconos oscuros que se invierten para verse sobre fondo negro */
+/* Estos iconos son negros y se invierten para verse sobre el fondo oscuro */
 .insignia[data-nombre="GitHub"] img,
 .insignia[data-nombre="Bash"] img {
     filter: invert(1);
@@ -716,7 +853,8 @@ video {
     margin-bottom: 32px;
 }
 
-.certificaciones-cuadricula {
+/* Las tarjetas se centran, así una sola certificación no queda pegada a la izquierda */
+.certificaciones-lista {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -816,6 +954,74 @@ video {
 .cert-enlace:hover {
     color: var(--oro-resalte);
     text-decoration: underline;
+}
+
+
+/* Proyectos */
+
+.proyectos-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+/* Tres tarjetas por fila, con el espacio de los dos huecos descontado */
+.proy-tarjeta {
+    flex: 0 1 calc((100% - 44px) / 3);
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+}
+
+.proy-imagen-caja {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(10, 13, 21, 0.95);
+    border: 1px solid rgba(212, 160, 23, 0.22);
+}
+
+.proy-imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* margin-top auto empuja el enlace al fondo para que queden alineados entre tarjetas */
+.proy-enlace {
+    margin-top: auto;
+    padding-top: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--oro-brillante);
+}
+
+.proy-enlace:hover {
+    color: var(--oro-resalte);
+    text-decoration: underline;
+}
+
+/* Las tarjetas extra empiezan ocultas y el script agrega proyectos-expandidos a la sección */
+.proyecto-extra {
+    display: none;
+}
+
+.proyectos-expandidos .proyecto-extra {
+    display: flex;
+}
+
+.proyectos-ver-mas {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
 }
 
 
@@ -924,7 +1130,7 @@ video {
 }
 
 
-/* Responsive */
+/* Tablet */
 
 @media (max-width: 992px) {
     .inicio-contenedor {
@@ -944,14 +1150,17 @@ video {
         padding: 8px 9px;
         font-size: 0.9rem;
     }
-}
 
-@media (max-width: 960px) {
-    .certificaciones-cuadricula {
+    .cuadricula {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .proy-tarjeta {
+        flex: 0 1 calc((100% - 22px) / 2);
     }
 }
 
+/* Móvil. El menú de enlaces se oculta y el encabezado se compacta */
 @media (max-width: 768px) {
     .encabezado {
         top: 8px;
@@ -998,6 +1207,7 @@ video {
         padding-bottom: 65px;
     }
 
+    /* La foto pasa arriba y el texto se centra */
     .inicio-contenedor {
         flex-direction: column-reverse;
         text-align: center;
@@ -1018,8 +1228,11 @@ video {
 
     .inicio-etiqueta,
     .inicio-descripcion {
-        margin: 0 auto;
         font-size: 1rem;
+    }
+
+    .inicio-descripcion {
+        margin: 0 auto;
     }
 
     .inicio-foto img {
@@ -1050,6 +1263,23 @@ video {
         height: 175px;
     }
 
+    .seccion.seccion-educacion {
+        padding-top: 32px;
+        padding-bottom: 45px;
+    }
+
+    .edu-tarjeta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 15px 16px;
+    }
+
+    .edu-logo-caja {
+        width: 56px;
+        height: 56px;
+    }
+
     .contacto-enlaces {
         gap: 10px;
     }
@@ -1068,9 +1298,15 @@ video {
     }
 }
 
-@media (max-width: 620px) {
-    .certificaciones-cuadricula {
+/* Móvil mediano. Todo pasa a una sola columna */
+@media (max-width: 640px) {
+    .cuadricula {
         grid-template-columns: 1fr;
+    }
+
+    .proy-tarjeta {
+        flex: 0 1 100%;
+        min-width: 0;
     }
 }
 
@@ -1105,6 +1341,7 @@ video {
     }
 }
 
+/* Quita animaciones para quien lo pide en su sistema */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -1113,5 +1350,124 @@ video {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+/* Pie de página */
+
+.pie-pagina {
+    margin-top: 20px;
+    padding: 42px 0 28px;
+    background: linear-gradient(
+        to bottom,
+        rgba(12, 15, 23, 0.45),
+        rgba(5, 7, 11, 0.96)
+    );
+    border-top: 1px solid rgba(212, 160, 23, 0.22);
+    color: var(--texto-tenue);
+}
+
+.pie-superior {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.pie-marca {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.pie-marca strong {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1.05rem;
+    color: var(--blanco);
+    letter-spacing: 0.5px;
+}
+
+.pie-marca span {
+    font-size: 0.88rem;
+    color: var(--oro-brillante);
+    font-weight: 600;
+}
+
+.pie-frase {
+    margin: 0;
+    padding: 0 18px;
+    text-align: center;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--oro-resalte);
+    text-shadow: 0 0 18px rgba(245, 215, 110, 0.14);
+}
+
+.pie-redes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pie-redes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: rgba(17, 21, 30, 0.85);
+    border: 1px solid rgba(212, 160, 23, 0.24);
+    color: var(--texto-suave);
+    font-size: 1.05rem;
+    transition:
+        transform var(--transicion),
+        color var(--transicion),
+        border-color var(--transicion),
+        background var(--transicion);
+}
+
+.pie-redes a:hover {
+    transform: translateY(-2px);
+    color: var(--oro-resalte);
+    border-color: var(--oro-brillante);
+    background: rgba(212, 160, 23, 0.12);
+}
+
+.pie-base {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+    font-size: 0.88rem;
+    color: var(--texto-tenue);
+}
+
+@media (max-width: 860px) {
+    .pie-superior {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .pie-marca,
+    .pie-redes {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .pie-frase {
+        padding: 0;
+    }
+
+    .pie-base {
+        justify-content: center;
+        text-align: center;
     }
 }

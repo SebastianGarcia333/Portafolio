@@ -13,6 +13,9 @@
         rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
     <link rel="stylesheet" href="styles.css" />
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='35%25' r='65%25'%3E%3Cstop offset='0%25' stop-color='%23FFF1A8'/%3E%3Cstop offset='55%25' stop-color='%23F5D76E'/%3E%3Cstop offset='100%25' stop-color='%23B8820E'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' stroke='%236E4504' stroke-width='0.8' stroke-linejoin='round' d='M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2zM9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5'/%3E%3C/svg%3E" />
 </head>
 
 <body>
@@ -22,26 +25,27 @@
             <a href="index.html" class="logo">Sebastian Garcia</a>
 
             <ul class="nav-enlaces">
-                <li><a href="#sobre-mi" data-i18n="nav_sobre_mi">Sobre mí</a></li>
-                <li><a href="#habilidades" data-i18n="nav_habilidades">Habilidades</a></li>
-                <li><a href="#servicios" data-i18n="nav_servicios">Servicios</a></li>
-                <li><a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a></li>
-                <li><a href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
+                <li><a href="#sobre-mi" data-texto="nav_sobre_mi">Sobre mí</a></li>
+                <li><a href="#habilidades" data-texto="nav_habilidades">Habilidades</a></li>
+                <li><a href="#servicios" data-texto="nav_servicios">Servicios</a></li>
+                <li><a href="#proyectos" data-texto="nav_proyectos">Proyectos</a></li>
+                <li><a href="#contacto" data-texto="nav_contacto">Contacto</a></li>
             </ul>
 
             <div class="nav-acciones">
-                <button type="button" id="btnIdioma" class="boton-idioma" aria-label="Cambiar idioma a inglés">
+                <button type="button" id="botonIdioma" class="boton-idioma" aria-label="Cambiar idioma a inglés">
                     EN
                 </button>
 
-                <a href="Plus/CV_Juan Sebastian Garcia.pdf" target="_blank" rel="noopener noreferrer"
-                    id="btnDescargarCV" class="boton boton-primario" data-i18n="btn_cv">
+                <a href="Plus/CV_Juan Sebastian Garcia.pdf" target="_blank" rel="noopener noreferrer" id="botonCV"
+                    class="boton boton-primario" data-texto="boton_cv">
                     Descargar CV
                 </a>
             </div>
         </nav>
     </header>
 
+    <!-- El video sube por detrás del encabezado y el degradado lo funde con el fondo -->
     <div class="banner-superior">
         <video autoplay loop muted playsinline>
             <source src="https://www.pexels.com/download/video/7615671/" type="video/mp4" />
@@ -52,17 +56,19 @@
     <section class="inicio">
         <div class="contenedor inicio-contenedor">
             <div class="inicio-texto">
-                <p class="inicio-etiqueta" data-i18n="hero_etiqueta">INGENIERO DE SISTEMAS</p>
-                <h1 data-i18n="hero_titulo">Hola, soy Sebastián García</h1>
-                <h2 data-i18n="hero_subtitulo">Ingeniero de Sistemas | Full-Stack Developer | Cloud-Focused Builder</h2>
-                <p class="inicio-descripcion" data-i18n="hero_desc">Desarrollo arquitectura backend, frontend y soluciones en la nube pensadas
-                    para crecer sin fricción, combinando buenas prácticas de ingeniería, automatización y bases sólidas
-                    para sistemas impulsados por datos</p>
+                <p class="inicio-etiqueta" data-texto="inicio_etiqueta">INGENIERO DE SISTEMAS</p>
+                <h1 data-texto="inicio_titulo">Hola, soy Sebastián García</h1>
+                <h2 data-texto="inicio_subtitulo">Ingeniero de Sistemas | Full-Stack Developer | Cloud-Focused Builder
+                </h2>
+                <p class="inicio-descripcion" data-texto="inicio_descripcion">Desarrollo arquitectura backend, frontend
+                    y
+                    soluciones en la nube pensadas para crecer sin fricción, combinando buenas prácticas de ingeniería,
+                    automatización y bases sólidas para sistemas impulsados por datos</p>
                 <div class="inicio-botones">
-                    <a href="#proyectos" class="boton boton-primario" data-i18n="btn_proyectos">Ver Proyectos</a>
+                    <a href="#proyectos" class="boton boton-primario" data-texto="boton_proyectos">Ver Proyectos</a>
                     <a href="https://www.linkedin.com/in/juansebastiangg/" target="_blank" rel="noopener noreferrer"
                         class="boton boton-secundario">
-                        <i class="fab fa-linkedin" style="margin-right: 7px;"></i>LinkedIn
+                        <i class="fab fa-linkedin"></i>LinkedIn
                     </a>
                 </div>
             </div>
@@ -75,15 +81,15 @@
 
     <section id="sobre-mi" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo" data-i18n="sec_sobre_sub">PERFIL</p>
-            <h2 class="seccion-titulo" data-i18n="sec_sobre_tit">Sobre Mí</h2>
+            <p class="seccion-subtitulo" data-texto="sobre_mi_subtitulo">PERFIL</p>
+            <h2 class="seccion-titulo" data-texto="sobre_mi_titulo">Sobre Mí</h2>
             <div class="panel sobre-mi">
                 <div class="sobre-mi-foto">
                     <img src="Plus/meaws.jpg" alt="Sebastián García" />
                 </div>
 
                 <div class="sobre-mi-texto">
-                    <p data-i18n="sobre_p1">
+                    <p data-texto="sobre_mi_p1">
                         Soy estudiante de Ingeniería de Sistemas y desarrollador enfocado en soluciones de software,
                         apasionado por la tecnología y el aprendizaje continuo. Actualmente, combino el desarrollo
                         backend con mi crecimiento en Cloud Computing, fortaleciendo mis conocimientos en arquitectura
@@ -91,13 +97,13 @@
                         escalables y confiables.
                     </p>
 
-                    <p data-i18n="sobre_p2">
+                    <p data-texto="sobre_mi_p2">
                         A largo plazo, planeo especializarme en Machine Learning e Inteligencia Artificial, combinando
                         la infraestructura en la nube con soluciones basadas en datos para construir sistemas
                         inteligentes que resuelvan problemas del mundo real.
                     </p>
 
-                    <p data-i18n="sobre_p3">
+                    <p data-texto="sobre_mi_p3">
                         Me motiva asumir nuevos retos, trabajar en equipo y aprender constantemente. Actualmente, estoy
                         abierto a oportunidades de nivel inicial (entry-level), pasantías o mi primer rol en Desarrollo
                         Backend, así como a proyectos colaborativos en Cloud Computing, DevOps, Machine Learning e
@@ -108,15 +114,96 @@
         </div>
     </section>
 
+    <section id="educacion" class="seccion seccion-educacion">
+        <div class="contenedor">
+            <h2 class="seccion-titulo" data-texto="educacion_titulo">Formación Académica y Educación</h2>
+
+            <div class="educacion-lista">
+
+                <article class="edu-tarjeta">
+                    <div class="edu-logo-caja">
+                        <img src="https://media.licdn.com/dms/image/v2/D4E0BAQHrljonKUuVOw/company-logo_200_200/B4EZardnARHcAI-/0/1746633388572/universidadean_logo?e=1798675200&v=beta&t=VOfTdU4S7rDlz7CWdtf3JDChPOll-_QeL0x7LhEz7EQ"
+                            alt="Logo Universidad EAN" class="edu-logo-img" />
+                    </div>
+
+                    <div class="edu-contenido">
+                        <div class="edu-encabezado">
+                            <div>
+                                <h3 class="edu-titulo" data-texto="edu1_titulo">Ingeniero de sistemas.</h3>
+                                <p class="edu-institucion" data-texto="edu1_institucion">Universidad EAN</p>
+                            </div>
+                            <span class="edu-estado" data-texto="edu1_estado">5.º semestre · En curso</span>
+                        </div>
+
+                        <p class="edu-descripcion" data-texto="edu1_descripcion">
+                            Desarrollo de software, arquitectura de sistemas, bases de datos y redes, complementado con
+                            Cloud Computing, bases de Machine Learning, Inteligencia Artificial y enfoque en
+                            emprendimiento e innovación.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="edu-tarjeta">
+                    <div class="edu-logo-caja">
+                        <img src="https://media.licdn.com/dms/image/v2/D4D0BAQH_MZUbWkJ1Eg/company-logo_200_200/B4DZueIig6JkAI-/0/1767884597876/generationorg_logo?e=1798675200&v=beta&t=B4ta5L5wUheC9F-mXSSm8o-EOW97W2ipAgEte8TNPSE"
+                            alt="Logo Generation Colombia" class="edu-logo-img" />
+                    </div>
+
+                    <div class="edu-contenido">
+                        <div class="edu-encabezado">
+                            <div>
+                                <h3 class="edu-titulo" data-texto="edu2_titulo">Desarrollador Full-Stack/Java</h3>
+                                <p class="edu-institucion" data-texto="edu2_institucion">Generation Colombia</p>
+                            </div>
+                            <span class="edu-estado" data-texto="edu2_estado">Diciembre de 2026</span>
+                        </div>
+
+                        <p class="edu-descripcion" data-texto="edu2_descripcion">
+                            Programa intensivo de desarrollo Full-Stack enfocado en Java, programación orientada a
+                            objetos, lógica backend, bases de datos y construcción de aplicaciones web modernas.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="edu-tarjeta">
+                    <div class="edu-logo-caja">
+                        <img src="https://media.licdn.com/dms/image/v2/D560BAQEyN4Sw59AmEg/company-logo_200_200/B56aF_ka25G4AE-/0/1793141616294?e=1798675200&v=beta&t=ngZQ8zwkYNZcVQ_jRUDgoe9mPjEft1iztr39BUyJ32M"
+                            alt="Logo Servicio Nacional de Aprendizaje (SENA)" class="edu-logo-img" />
+                    </div>
+
+                    <div class="edu-contenido">
+                        <div class="edu-encabezado">
+                            <div>
+                                <h3 class="edu-titulo" data-texto="edu3_titulo">Técnico en sistemas</h3>
+                                <p class="edu-institucion" data-texto="edu3_institucion">Servicio Nacional de
+                                    Aprendizaje (SENA)
+                                </p>
+                            </div>
+                            <span class="edu-estado" data-texto="edu3_estado">Noviembre de 2024</span>
+                        </div>
+
+                        <p class="edu-descripcion" data-texto="edu3_descripcion">
+                            Formación técnica orientada a redes y telecomunicaciones, abarcando implementación de redes
+                            físicas de datos bajo estándares técnicos, mantenimiento de equipos de cómputo, atención a
+                            requerimientos y aplicación en etapa práctica.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
     <section id="habilidades" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo" data-i18n="sec_hab_sub">STACK TÉCNICO</p>
-            <h2 class="seccion-titulo" data-i18n="sec_hab_tit">Habilidades</h2>
-            <div class="cuadricula cuadricula-3">
+            <p class="seccion-subtitulo" data-texto="habilidades_subtitulo">STACK TÉCNICO</p>
+            <h2 class="seccion-titulo" data-texto="habilidades_titulo">Habilidades</h2>
+            <div class="cuadricula">
 
                 <div class="panel">
-                    <h3 data-i18n="hab_back_tit">Lenguajes y Backend</h3>
-                    <p data-i18n="hab_back_desc">Programación orientada a objetos, lógica de negocio, estructuras de datos y servicios web.</p>
+                    <h3 data-texto="habilidad_backend_titulo">Lenguajes y Backend</h3>
+                    <p data-texto="habilidad_backend_descripcion">Programación orientada a objetos, lógica de negocio,
+                        estructuras de datos y servicios web.</p>
                     <div class="insignias">
                         <div class="insignia" data-nombre="Java">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
@@ -162,8 +249,10 @@
                 </div>
 
                 <div class="panel">
-                    <h3 data-i18n="hab_front_tit">Web y Frontend</h3>
-                    <p data-i18n="hab_front_desc">Construcción de interfaces limpias, diseño responsivo e interactividad en el navegador.</p>
+                    <h3 data-texto="habilidad_frontend_titulo">Web y Frontend</h3>
+                    <p data-texto="habilidad_frontend_descripcion">Construcción de interfaces limpias, diseño responsivo
+                        e
+                        interactividad en el navegador.</p>
                     <div class="insignias">
                         <div class="insignia" data-nombre="HTML5">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
@@ -193,8 +282,9 @@
                 </div>
 
                 <div class="panel">
-                    <h3 data-i18n="hab_cloud_tit">Cloud y Seguridad</h3>
-                    <p data-i18n="hab_cloud_desc">Arquitectura esencial en la nube, fundamentos de redes y defensa de sistemas.</p>
+                    <h3 data-texto="habilidad_cloud_titulo">Cloud y Seguridad</h3>
+                    <p data-texto="habilidad_cloud_descripcion">Arquitectura esencial en la nube, fundamentos de redes y
+                        defensa de sistemas.</p>
                     <div class="insignias">
                         <div class="insignia" data-nombre="AWS">
                             <i class="fab fa-aws icono-aws"></i>
@@ -236,10 +326,10 @@
 
     <section class="certificaciones" id="certificaciones">
         <div class="certificaciones-encabezado">
-            <h2 class="seccion-titulo" data-i18n="sec_cert_tit">Certificaciones</h2>
+            <h2 class="seccion-titulo" data-texto="certificaciones_titulo">Certificaciones</h2>
         </div>
 
-        <div class="certificaciones-cuadricula">
+        <div class="certificaciones-lista">
             <article class="cert-tarjeta">
                 <div class="cert-imagen-caja">
                     <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
@@ -258,55 +348,35 @@
 
                 <a href="https://www.credly.com/badges/e467e280-c5b9-4e1e-bac5-ee45d20f2dbf/linked_in?t=tgwvk4"
                     target="_blank" rel="noopener noreferrer" class="cert-enlace">
-                    <span data-i18n="cert_ver">Ver credencial</span> <i class="fas fa-arrow-up-right-from-square"></i>
+                    <span data-texto="certificacion_ver">Ver credencial</span> <i
+                        class="fas fa-arrow-up-right-from-square"></i>
                 </a>
             </article>
-
-            <!--
-            <article class="cert-tarjeta">
-                <div class="cert-imagen-caja">
-                    <img src="https://assets.community.aws/a/2wYEJRe62DSNg8QS4P84Ti8d7uI/aws-.webp?imgSize=341x341"
-                        alt="Certificado AWS Certified AI Practitioner" class="cert-imagen" />
-                </div>
-
-                <div class="cert-superior">
-                    <div class="cert-icono" aria-hidden="true">
-                        <i class="fab fa-aws"></i>
-                    </div>
-                    <span class="cert-fecha">2026</span>
-                </div>
-
-                <h3 class="cert-titulo">AWS Certified AI Practitioner</h3>
-                <p class="cert-emisor">Amazon Web Services (AWS)</p>
-
-                <a href="#" target="_blank" rel="noopener noreferrer" class="cert-enlace">
-                    <span data-i18n="cert_ver">Ver credencial</span> <i class="fas fa-arrow-up-right-from-square"></i>
-                </a>
-            </article>
-            -->
         </div>
     </section>
 
     <section id="servicios" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo" data-i18n="sec_serv_sub">CAPACIDADES</p>
-            <h2 class="seccion-titulo" data-i18n="sec_serv_tit">Servicios</h2>
-            <div class="cuadricula cuadricula-3">
+            <p class="seccion-subtitulo" data-texto="servicios_subtitulo">CAPACIDADES</p>
+            <h2 class="seccion-titulo" data-texto="servicios_titulo">Servicios</h2>
+            <div class="cuadricula">
                 <div class="panel">
-                    <h3 data-i18n="serv1_tit">Backend Development</h3>
-                    <p data-i18n="serv1_desc">Desarrollo de lógica de negocio, estructuración de datos y servicios web organizados en Java.
-                        Busco construir código limpio, mantenible y bien fundamentado.</p>
+                    <h3 data-texto="servicio1_titulo">Backend Development</h3>
+                    <p data-texto="servicio1_descripcion">Desarrollo de lógica de negocio, estructuración de datos y
+                        servicios web organizados en Java. Busco construir código limpio, mantenible y bien
+                        fundamentado.</p>
                 </div>
                 <div class="panel">
-                    <h3 data-i18n="serv2_tit">Cloud Essentials</h3>
-                    <p data-i18n="serv2_desc">Comprensión y aplicación de arquitectura en la nube, buenas prácticas de seguridad, entornos
-                        Linux/contenedores e infraestructura escalable sobre AWS, apoyando despliegues
-                        confiables y automatizados.</p>
+                    <h3 data-texto="servicio2_titulo">Cloud Essentials</h3>
+                    <p data-texto="servicio2_descripcion">Comprensión y aplicación de arquitectura en la nube, buenas
+                        prácticas de seguridad, entornos Linux/contenedores e infraestructura escalable sobre AWS,
+                        apoyando despliegues confiables y automatizados.</p>
                 </div>
                 <div class="panel">
-                    <h3 data-i18n="serv3_tit">Full-Stack Web</h3>
-                    <p data-i18n="serv3_desc">Creación de sitios y aplicaciones web responsivas que conectan interfaces claras en el navegador
-                        con la lógica y los datos del sistema. Ideal para dar vida a productos web completos.</p>
+                    <h3 data-texto="servicio3_titulo">Full-Stack Web</h3>
+                    <p data-texto="servicio3_descripcion">Creación de sitios y aplicaciones web responsivas que conectan
+                        interfaces claras en el navegador con la lógica y los datos del sistema. Ideal para dar vida a
+                        productos web completos.</p>
                 </div>
             </div>
         </div>
@@ -314,39 +384,117 @@
 
     <section id="proyectos" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo" data-i18n="sec_proy_sub">TRABAJOS</p>
-            <h2 class="seccion-titulo" data-i18n="sec_proy_tit">Proyectos</h2>
-            <div class="cuadricula cuadricula-2">
-                <div class="panel">
-                    <h3 data-i18n="proy1_tit">Pasión Viajera — Agencia de Viajes</h3>
-                    <p data-i18n="proy1_desc">Sitio web de agencia de viajes con catálogo de destinos, sección institucional y flujo
-                        interactivo.</p>
+            <p class="seccion-subtitulo" data-texto="proyectos_subtitulo">TRABAJOS</p>
+            <h2 class="seccion-titulo" data-texto="proyectos_titulo">Proyectos</h2>
+
+            <div class="proyectos-lista">
+                <!-- Los tres primeros proyectos se ven siempre -->
+                <article class="panel proy-tarjeta">
+                    <div class="proy-imagen-caja">
+                        <img src="Plus/Proyecto1.png" alt="Pasión Viajera — Agencia de Viajes" class="proy-imagen" />
+                    </div>
+                    <h3 data-texto="proyecto1_titulo">Pasión Viajera — Agencia de Viajes</h3>
+                    <p data-texto="proyecto1_descripcion">Sitio web de agencia de viajes con catálogo de destinos,
+                        sección institucional y flujo interactivo.</p>
                     <div class="etiquetas">
                         <span class="etiqueta">HTML</span>
                         <span class="etiqueta">CSS</span>
                         <span class="etiqueta">Bootstrap</span>
                         <span class="etiqueta">JavaScript</span>
                     </div>
-                </div>
-                <div class="panel">
-                    <h3 data-i18n="proy2_tit">Sistemas y Prácticas en Java</h3>
-                    <p data-i18n="proy2_desc">Ejercicios y módulos aplicando encapsulamiento, herencia, polimorfismo, arreglos y manejo de
-                        datos.</p>
-                    <div class="etiquetas">
-                        <span class="etiqueta">Java</span>
-                        <span class="etiqueta">POO</span>
+                    <a href="https://github.com/SebastianGarcia333/Proyecto_Gestion_de_reservas" target="_blank"
+                        rel="noopener noreferrer" class="proy-enlace" data-texto="proyecto_ver">Ver proyecto</a>
+                </article>
+
+                <article class="panel proy-tarjeta">
+                    <div class="proy-imagen-caja">
+                        <img src="Plus/Proyecto2.png" alt="Planificador de Tareas Personal" class="proy-imagen" />
                     </div>
-                </div>
+                    <h3 data-texto="proyecto2_titulo">Planificador de Tareas Personal</h3>
+                    <p data-texto="proyecto2_descripcion">Aplicación web para organizar tareas diarias, prioridades y
+                        seguimiento de pendientes con una interfaz clara e interactiva.</p>
+                    <div class="etiquetas">
+                        <span class="etiqueta">HTML5</span>
+                        <span class="etiqueta">CSS3</span>
+                        <span class="etiqueta">JavaScript</span>
+                    </div>
+                    <a href="https://github.com/SebastianGarcia333/Planificador_de_tareas" target="_blank"
+                        rel="noopener noreferrer" class="proy-enlace" data-texto="proyecto_ver">Ver proyecto</a>
+                </article>
+
+                <article class="panel proy-tarjeta">
+                    <div class="proy-imagen-caja">
+                        <img src="Plus/Proyecto3.png" alt="Concesionario de Autos" class="proy-imagen" />
+                    </div>
+                    <h3 data-texto="proyecto3_titulo">Concesionario de Autos</h3>
+                    <p data-texto="proyecto3_descripcion">Sitio web para concesionario automotriz con catálogo de
+                        vehículos, ficha de modelos e interfaz interactiva.</p>
+                    <div class="etiquetas">
+                        <span class="etiqueta">HTML</span>
+                        <span class="etiqueta">CSS</span>
+                        <span class="etiqueta">JavaScript</span>
+                    </div>
+                    <a href="https://github.com/SebastianGarcia333" target="_blank" rel="noopener noreferrer"
+                        class="proy-enlace" data-texto="proyecto_ver">Ver proyecto</a>
+                </article>
+
+                <!-- Estos dos se muestran al pulsar "Ver más" -->
+                <article class="panel proy-tarjeta proyecto-extra">
+                    <div class="proy-imagen-caja">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkqwrtcqIAf7PuZzjGMcXxJw8NJ3Gww2sd-QDlpOLdsygSdx_hNWgY3pqp&s=10"
+                            alt="Factores de Riesgo de Enfermedad Cardíaca — BRFSS 2022" class="proy-imagen" />
+                    </div>
+                    <h3 data-texto="proyecto_datos_titulo">Factores de Riesgo Cardíaco — BRFSS 2022</h3>
+                    <p data-texto="proyecto_datos_descripcion">Ciclo completo de ciencia de datos sobre ~445.000
+                        registros del CDC: limpieza, EDA, pruebas de hipótesis (Chi-cuadrado, Mann-Whitney U) y modelos
+                        predictivos.</p>
+                    <div class="etiquetas">
+                        <span class="etiqueta">Python</span>
+                        <span class="etiqueta">Pandas</span>
+                        <span class="etiqueta">Scikit-Learn</span>
+                        <span class="etiqueta">SciPy</span>
+                        <span class="etiqueta">Data Science</span>
+                    </div>
+                    <a href="https://github.com/SebastianGarcia333/Proyecto_DataXperience" target="_blank"
+                        rel="noopener noreferrer" class="proy-enlace" data-texto="proyecto_ver">Ver proyecto</a>
+                </article>
+
+                <article class="panel proy-tarjeta proyecto-extra">
+                    <div class="proy-imagen-caja">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo6XQrS2Guu1bVGBFiei11jCJrxjDu5Rgn3VwlEkTN-AMXfDqrBYPPHo4&s=10"
+                            alt="Sistema IoT de Parqueadero Concurrente" class="proy-imagen" />
+                    </div>
+                    <h3 data-texto="proyecto_iot_titulo">Sistema IoT de Parqueadero Concurrente</h3>
+                    <p data-texto="proyecto_iot_descripcion">Sistema distribuido cliente-servidor en WiFi con Raspberry
+                        Pi
+                        Pico 2W, sensores IR, servos SG90, GUI en Tkinter de 40 puestos, sincronización con Locks y
+                        persistencia en JSON.</p>
+                    <div class="etiquetas">
+                        <span class="etiqueta">Python</span>
+                        <span class="etiqueta">MicroPython</span>
+                        <span class="etiqueta">Sockets TCP/IP</span>
+                        <span class="etiqueta">Tkinter</span>
+                        <span class="etiqueta">Pico 2W</span>
+                    </div>
+                    <a href="https://github.com/SebastianGarcia333/Proyecto_Arquitectura" target="_blank"
+                        rel="noopener noreferrer" class="proy-enlace" data-texto="proyecto_ver">Ver proyecto</a>
+                </article>
+            </div>
+
+            <div class="proyectos-ver-mas">
+                <button type="button" id="botonVerMas" class="boton boton-secundario" aria-expanded="false">
+                    Ver más
+                </button>
             </div>
         </div>
     </section>
 
     <section id="contacto" class="seccion">
         <div class="contenedor">
-            <p class="seccion-subtitulo" data-i18n="sec_cont_sub">CANAL DIRECTO</p>
-            <h2 class="seccion-titulo" data-i18n="sec_cont_tit">Contáctame</h2>
+            <p class="seccion-subtitulo" data-texto="contacto_subtitulo">CANAL DIRECTO</p>
+            <h2 class="seccion-titulo" data-texto="contacto_titulo">Contáctame</h2>
 
-            <p class="contacto-descripcion" data-i18n="cont_desc">
+            <p class="contacto-descripcion" data-texto="contacto_descripcion">
                 ¿Tienes una oportunidad laboral, un proyecto tecnológico
                 o simplemente quieres conectar? Estoy abierto a conversar.
             </p>
@@ -364,7 +512,7 @@
                 <a href="mailto:sebastiang.swo@gmail.com" class="contacto-item">
                     <span class="contacto-icono"><i class="fas fa-envelope"></i></span>
                     <span class="contacto-texto">
-                        <strong data-i18n="cont_email">Email</strong>
+                        <strong data-texto="contacto_email">Email</strong>
                         <small>sebastiang.swo@gmail.com</small>
                     </span>
                 </a>
@@ -373,8 +521,8 @@
                     rel="noopener noreferrer" class="contacto-item">
                     <span class="contacto-icono"><i class="fas fa-location-dot"></i></span>
                     <span class="contacto-texto">
-                        <strong data-i18n="cont_ubicacion">Ubicación</strong>
-                        <small data-i18n="cont_ciudad">Bogotá, Colombia</small>
+                        <strong data-texto="contacto_ubicacion">Ubicación</strong>
+                        <small data-texto="contacto_ciudad">Bogotá, Colombia</small>
                     </span>
                 </a>
 
@@ -390,10 +538,37 @@
         </div>
     </section>
 
-    <footer class="pie-pagina">
-        <div class="contenedor pie-fila">
-            <span>Sebastián García</span>
-            <span data-i18n="pie_carrera">Ingeniería de Sistemas</span>
+<footer class="pie-pagina">
+        <div class="contenedor">
+            <div class="pie-superior">
+                <div class="pie-marca">
+                    <strong>Sebastián García</strong>
+                    <span data-texto="pie_carrera">Ingeniería de Sistemas</span>
+                </div>
+
+                <blockquote class="pie-frase" data-texto="pie_frase">
+                    “Las personas lo suficientemente locas como para pensar que pueden cambiar el mundo son las que lo hacen.”
+                </blockquote>
+
+                <div class="pie-redes" aria-label="Redes sociales">
+                    <a href="https://www.linkedin.com/in/juansebastiangg/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/SebastianGarcia333" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:sebastiang.swo@gmail.com" aria-label="Correo electrónico">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pie-base">
+                <span>© 2026 Sebastián García</span>
+                <span data-texto="pie_ubicacion">Bogotá, Colombia</span>
+            </div>
         </div>
     </footer>
 
