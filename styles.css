@@ -625,27 +625,27 @@ video {
 
 /* Esta sección lleva menos espacio vertical que las demás */
 .seccion.seccion-educacion {
-    padding-top: 38px;
-    padding-bottom: 55px;
+    padding-top: 44px;
+    padding-bottom: 62px;
 }
 
 .educacion-lista {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    margin-top: 18px;
+    gap: 16px;
+    margin-top: 22px;
 }
 
 .edu-tarjeta {
     position: relative;
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 22px;
     width: 100%;
-    padding: 15px 20px;
+    padding: 20px 26px;
     background: var(--fondo-panel);
     border: 1px solid var(--borde-sutil);
-    border-radius: 12px;
+    border-radius: 14px;
     box-shadow: var(--sombra-tarjeta);
     overflow: hidden;
     transition:
@@ -659,8 +659,8 @@ video {
     content: "";
     position: absolute;
     top: 0;
-    left: 20px;
-    width: 36px;
+    left: 24px;
+    width: 42px;
     height: 2px;
     background: linear-gradient(90deg, var(--oro-profundo), var(--oro-resalte), var(--oro));
     opacity: 0.8;
@@ -677,14 +677,14 @@ video {
 }
 
 .edu-tarjeta:hover::before {
-    width: 65px;
+    width: 72px;
 }
 
 .edu-logo-caja {
     flex-shrink: 0;
-    width: 64px;
-    height: 64px;
-    border-radius: 11px;
+    width: 76px;
+    height: 76px;
+    border-radius: 13px;
     background: rgba(10, 13, 21, 0.95);
     border: 1px solid rgba(212, 160, 23, 0.24);
     overflow: hidden;
@@ -714,14 +714,14 @@ video {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 14px;
     flex-wrap: wrap;
-    margin-bottom: 4px;
+    margin-bottom: 6px;
 }
 
 .edu-titulo {
     font-family: 'Chakra Petch', sans-serif;
-    font-size: 1.08rem;
+    font-size: 1.18rem;
     font-weight: 700;
     color: var(--blanco);
     line-height: 1.25;
@@ -730,16 +730,16 @@ video {
 .edu-institucion {
     color: var(--oro-brillante);
     font-weight: 700;
-    font-size: 0.92rem;
+    font-size: 0.98rem;
     line-height: 1.3;
 }
 
 .edu-estado {
     display: inline-block;
-    padding: 3px 10px;
+    padding: 4px 12px;
     border-radius: 999px;
     font-family: 'Chakra Petch', sans-serif;
-    font-size: 0.72rem;
+    font-size: 0.78rem;
     font-weight: 700;
     color: var(--oro-resalte);
     background: rgba(212, 160, 23, 0.11);
@@ -749,8 +749,8 @@ video {
 
 .edu-descripcion {
     color: var(--texto-suave);
-    font-size: 0.93rem;
-    line-height: 1.5;
+    font-size: 1rem;
+    line-height: 1.55;
 }
 
 
@@ -1115,18 +1115,97 @@ video {
 /* Pie de página */
 
 .pie-pagina {
-    padding: 28px 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.07);
-    font-size: 0.95rem;
+    margin-top: 20px;
+    padding: 42px 0 28px;
+    background: linear-gradient(
+        to bottom,
+        rgba(12, 15, 23, 0.45),
+        rgba(5, 7, 11, 0.96)
+    );
+    border-top: 1px solid rgba(212, 160, 23, 0.22);
     color: var(--texto-tenue);
 }
 
-.pie-fila {
+.pie-superior {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.pie-marca {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.pie-marca strong {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1.05rem;
+    color: var(--blanco);
+    letter-spacing: 0.5px;
+}
+
+.pie-marca span {
+    font-size: 0.88rem;
+    color: var(--oro-brillante);
+    font-weight: 600;
+}
+
+.pie-frase {
+    margin: 0;
+    padding: 0 18px;
+    text-align: center;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--oro-resalte);
+    text-shadow: 0 0 18px rgba(245, 215, 110, 0.14);
+}
+
+.pie-redes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pie-redes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: rgba(17, 21, 30, 0.85);
+    border: 1px solid rgba(212, 160, 23, 0.24);
+    color: var(--texto-suave);
+    font-size: 1.05rem;
+    transition:
+        transform var(--transicion),
+        color var(--transicion),
+        border-color var(--transicion),
+        background var(--transicion);
+}
+
+.pie-redes a:hover {
+    transform: translateY(-2px);
+    color: var(--oro-resalte);
+    border-color: var(--oro-brillante);
+    background: rgba(212, 160, 23, 0.12);
+}
+
+.pie-base {
     display: flex;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 12px;
+    padding-top: 18px;
+    font-size: 0.88rem;
+    color: var(--texto-tenue);
 }
 
 
@@ -1157,6 +1236,29 @@ video {
 
     .proy-tarjeta {
         flex: 0 1 calc((100% - 22px) / 2);
+    }
+}
+
+@media (max-width: 860px) {
+    .pie-superior {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .pie-marca,
+    .pie-redes {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .pie-frase {
+        padding: 0;
+    }
+
+    .pie-base {
+        justify-content: center;
+        text-align: center;
     }
 }
 
@@ -1264,20 +1366,20 @@ video {
     }
 
     .seccion.seccion-educacion {
-        padding-top: 32px;
-        padding-bottom: 45px;
+        padding-top: 36px;
+        padding-bottom: 48px;
     }
 
     .edu-tarjeta {
         flex-direction: column;
         align-items: flex-start;
-        gap: 12px;
-        padding: 15px 16px;
+        gap: 14px;
+        padding: 18px 18px;
     }
 
     .edu-logo-caja {
-        width: 56px;
-        height: 56px;
+        width: 64px;
+        height: 64px;
     }
 
     .contacto-enlaces {
@@ -1290,11 +1392,6 @@ video {
 
     .contacto-item small {
         font-size: 0.76rem;
-    }
-
-    .pie-fila {
-        justify-content: center;
-        text-align: center;
     }
 }
 
@@ -1350,124 +1447,5 @@ video {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
-    }
-}
-
-/* Pie de página */
-
-.pie-pagina {
-    margin-top: 20px;
-    padding: 42px 0 28px;
-    background: linear-gradient(
-        to bottom,
-        rgba(12, 15, 23, 0.45),
-        rgba(5, 7, 11, 0.96)
-    );
-    border-top: 1px solid rgba(212, 160, 23, 0.22);
-    color: var(--texto-tenue);
-}
-
-.pie-superior {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 28px;
-    padding-bottom: 24px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.pie-marca {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-}
-
-.pie-marca strong {
-    font-family: 'Chakra Petch', sans-serif;
-    font-size: 1.05rem;
-    color: var(--blanco);
-    letter-spacing: 0.5px;
-}
-
-.pie-marca span {
-    font-size: 0.88rem;
-    color: var(--oro-brillante);
-    font-weight: 600;
-}
-
-.pie-frase {
-    margin: 0;
-    padding: 0 18px;
-    text-align: center;
-    font-family: 'Chakra Petch', sans-serif;
-    font-size: clamp(0.95rem, 1.5vw, 1.1rem);
-    font-weight: 600;
-    line-height: 1.55;
-    color: var(--oro-resalte);
-    text-shadow: 0 0 18px rgba(245, 215, 110, 0.14);
-}
-
-.pie-redes {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.pie-redes a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 38px;
-    height: 38px;
-    border-radius: 10px;
-    background: rgba(17, 21, 30, 0.85);
-    border: 1px solid rgba(212, 160, 23, 0.24);
-    color: var(--texto-suave);
-    font-size: 1.05rem;
-    transition:
-        transform var(--transicion),
-        color var(--transicion),
-        border-color var(--transicion),
-        background var(--transicion);
-}
-
-.pie-redes a:hover {
-    transform: translateY(-2px);
-    color: var(--oro-resalte);
-    border-color: var(--oro-brillante);
-    background: rgba(212, 160, 23, 0.12);
-}
-
-.pie-base {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding-top: 18px;
-    font-size: 0.88rem;
-    color: var(--texto-tenue);
-}
-
-@media (max-width: 860px) {
-    .pie-superior {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 18px;
-    }
-
-    .pie-marca,
-    .pie-redes {
-        justify-content: center;
-        align-items: center;
-    }
-
-    .pie-frase {
-        padding: 0;
-    }
-
-    .pie-base {
-        justify-content: center;
-        text-align: center;
     }
 }

@@ -93,7 +93,7 @@ const TRADUCCIONES = {
         contacto_ciudad: "Bogotá, Colombia",
 
         pie_carrera: "Ingeniería de Sistemas",
-        pie_frase: "“Las personas lo suficientemente locas como para pensar que pueden cambiar el mundo son las que lo hacen.”",
+        pie_frase: "“Aprender, construir, depurar y mejorar: la ingeniería nunca se detiene.”",
         pie_ubicacion: "Bogotá, Colombia"
     },
 
@@ -177,7 +177,7 @@ const TRADUCCIONES = {
         contacto_ciudad: "Bogotá, Colombia",
 
         pie_carrera: "Systems Engineering",
-        pie_frase: "“The people who are crazy enough to think they can change the world are the ones who do.”",
+        pie_frase: "“Learn, build, debug, and improve: engineering never stops.”",
         pie_ubicacion: "Bogotá, Colombia"
     }
 };
